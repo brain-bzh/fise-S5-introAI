@@ -1,0 +1,24 @@
+<section id="ordres-grandeur" class="slide">
+<div class="head"><p class="eyebrow">04 · DEEP LEARNING</p><h2>Ordres de grandeurs pour les modèles de Fondation</h2></div>
+<table class="tbl">
+<tr><th style="width:15%;">Modalité</th><th style="width:24%;">Taille du dataset (entraînement)</th><th style="width:24%;">Nombre de paramètres</th><th style="width:37%;">Exemples SOTA (fin 2026)</th></tr>
+<tr class="zebra"><td><b>Texte (LLM)</b></td><td>15 à 35 T de tokens</td><td>0,5 à ~3 T (MoE), dont 15 à 100 Md actifs</td><td>DeepSeek V4, Kimi K3, Qwen3.5, Mistral Large 4</td></tr>
+<tr><td><b>Image (génération)</b></td><td>1 à 5 Md d’images</td><td>6 à 32 Md (jusqu’à 80 Md en MoE)</td><td>FLUX.2, Qwen-Image, HunyuanImage 3.0</td></tr>
+<tr class="zebra"><td><b>Vidéo (génération)</b></td><td>~100 M de clips + des Md d’images</td><td>5 à 30 Md (jusqu’à 114 Md en MoE)</td><td>Wan 2.2, HunyuanVideo 1.5, Veo 3.1, Sora 2</td></tr>
+<tr><td><b>Audio (parole, musique)</b></td><td>5 M à 100 M+ d’heures</td><td>1 à 30 Md</td><td>Whisper large-v3, Voxtral (Mistral), Qwen3-Omni</td></tr>
+<tr class="zebra"><td><b>Biologie</b></td><td>9,3 T nucléotides (ADN) ; 2,8 Md protéines</td><td>40 à 98 Md</td><td>Evo 2 (Arc Institute), ESM3 (EvolutionaryScale)</td></tr>
+</table>
+<div class="row" style="gap:24px;">
+<div class="card grow" style="padding:20px 28px;gap:4px;"><p class="small"><b>Md</b> = milliard (10⁹) · <b>T</b> = millier de milliards (10¹²)</p><p class="small"><b>MoE</b> (« mélange d’experts ») : seuls 3 à 5 % des paramètres servent pour chaque token</p></div>
+<div class="card grow" style="padding:20px 28px;gap:4px;"><p class="small"><b>Modèles fermés</b> (OpenAI, Anthropic, Google) : tailles non publiées</p><p class="small"><b>Calcul</b> : ~10²⁵ FLOP (ouverts) à ~10²⁷ FLOP (fermés, estimation Epoch AI)</p></div>
+</div>
+<p class="src">Sources : fiches Hugging Face et rapports techniques des modèles, Epoch AI (nov. 2026) · détail dans les notes</p>
+<aside>Transfert, foundation models, notion d’embeddings.
+Chiffres fin 2026, issus des modèles à poids ouverts (les laboratoires fermés ne publient plus ni paramètres ni données).
+TEXTE : DeepSeek V4-Pro 1,6 T / 49 Md actifs, >32 T tokens (HF deepseek-ai/DeepSeek-V4-Pro, avril 2026) ; Kimi K3 2,8 T / 104 Md actifs (HF moonshotai/Kimi-K3, juillet 2026) ; Kimi K2 1 T / 32 Md, 15,5 T tokens ; Mistral Large 4, 1 T paramètres, poids ouverts (mistral.ai, oct. 2026) ; Nemotron 3 Ultra ~20 T tokens (NVIDIA) ; Qwen3 36 T tokens ; Llama 4 >30 T tokens.
+IMAGE : HunyuanImage 3.0 80 Md MoE / 13 Md actifs, ~5 Md d’images retenues sur >10 Md (arXiv 2509.23951) ; FLUX.2 [dev] 32 Md (BFL, nov. 2025) ; Qwen-Image 20 Md.
+VIDÉO : Seaweed-7B ~100 M de clips (arXiv 2504.08685) ; Wan 2.2 27 Md / 14 Md actifs ; MAGI-2 114 Md MoE / 6 Md actifs (Sand.ai, 2026). Ligne la moins bien documentée.
+AUDIO : Whisper large-v3, 5 M h (1 M étiquetées faiblement + 4 M pseudo-étiquetées) ; encodeur Qwen3-Omni ~20 M h ; MiMo-Audio >100 M h, 7 Md ; Voxtral 4,7 / 24,3 Md (Mistral, 2025). Musique : Suno v6 (fermé).
+BIOLOGIE : Evo 2, 40 Md, 9,3 T nucléotides (Nature, 2026) ; ESM3, 98 Md, ~2,8 Md protéines (Science, 2025).
+CALCUL ET COÛT : DeepSeek V4-Pro ~1e25 FLOP, Kimi K3 ~2e25 ; Grok 4 ~5e26 FLOP, ~490 M$ de calcul pour le run final (Epoch AI). Le calcul d’entraînement croît d’environ ×5 par an (epoch.ai/trends). DeepSeek V3 : ~5,6 M$ annoncés pour le run final.</aside>
+</section>

@@ -1,0 +1,37 @@
+<section id="llm" class="slide">
+<div class="head"><p class="eyebrow">04 · DEEP LEARNING</p><h2>Comment fonctionne un LLM ?</h2></div>
+<p class="lead">Un grand modèle de langage (LLM) prédit le <b>token suivant</b>, puis recommence.</p>
+<div class="row center" style="gap:26px;margin-top:10px;">
+<div class="col" style="gap:12px;">
+<p class="cap">1 · texte découpé en tokens</p>
+<div class="row" style="gap:10px;">
+<p style="font-size:28px;background:#E8EFF2;border:2px solid #C9D5DD;border-radius:12px;padding:10px 16px;color:#13283D;">Le</p>
+<p style="font-size:28px;background:#E8EFF2;border:2px solid #C9D5DD;border-radius:12px;padding:10px 16px;color:#13283D;">chat</p>
+<p style="font-size:28px;background:#E8EFF2;border:2px solid #C9D5DD;border-radius:12px;padding:10px 16px;color:#13283D;">dort</p>
+<p style="font-size:28px;background:#E8EFF2;border:2px solid #C9D5DD;border-radius:12px;padding:10px 16px;color:#13283D;">sur</p>
+<p style="font-size:28px;background:#E8EFF2;border:2px solid #C9D5DD;border-radius:12px;padding:10px 16px;color:#13283D;">le</p>
+</div>
+</div>
+<x-shape kind="arrow-right" style="width:56px;height:28px;background:#8FA3B5;"></x-shape>
+<div class="col" style="gap:12px;">
+<p class="cap">2 · réseau de neurones</p>
+<div class="card" style="background:#13283D;width:300px;align-items:center;padding:30px 24px;"><p class="txt" style="color:#F7F7F4;font-weight:700;">Transformer</p><p class="cap" style="color:#B9C7D3;">mécanisme d’attention</p></div>
+</div>
+<x-shape kind="arrow-right" style="width:56px;height:28px;background:#8FA3B5;"></x-shape>
+<div class="col" style="gap:10px;width:470px;">
+<p class="cap">3 · probabilité du token suivant</p>
+<div class="row center" style="gap:12px;"><p class="small" style="width:110px;">canapé</p><div style="width:228px;height:30px;background:#00789F;border-radius:6px;"></div><p class="small">38 %</p></div>
+<div class="row center" style="gap:12px;"><p class="small" style="width:110px;">lit</p><div style="width:126px;height:30px;background:#8FA3B5;border-radius:6px;"></div><p class="small">21 %</p></div>
+<div class="row center" style="gap:12px;"><p class="small" style="width:110px;">tapis</p><div style="width:84px;height:30px;background:#8FA3B5;border-radius:6px;"></div><p class="small">14 %</p></div>
+<div class="row center" style="gap:12px;"><p class="small" style="width:110px;">toit</p><div style="width:36px;height:30px;background:#8FA3B5;border-radius:6px;"></div><p class="small">6 %</p></div>
+<p class="cap">exemple illustratif</p>
+</div>
+</div>
+<div style="flex:1;"></div>
+<div class="row" style="gap:24px;">
+<div class="card grow" style="gap:6px;"><p class="txt strong">Token</p><p class="small">un morceau de mot (≈ ¾ de mot en anglais) ; le modèle manipule des vecteurs, pas des lettres</p></div>
+<div class="card grow" style="gap:6px;"><p class="txt strong">Génération</p><p class="small">on tire un token selon ces probabilités, on l’ajoute au texte, et on recommence</p></div>
+<div class="card grow" style="gap:6px;"><p class="txt strong">Contexte</p><p class="small">le modèle « voit » tout le texte précédent : jusqu’à ~1 million de tokens</p></div>
+</div>
+<aside>Le pré-entraînement est auto-supervisé : sur des milliers de milliards de tokens, la cible est simplement le token suivant (voir les ordres de grandeur). Le Transformer (Vaswani et al., « Attention Is All You Need », 2017) pondère, pour chaque token, l’importance de tous les tokens précédents : c’est le mécanisme d’attention. Les probabilités affichées sont un exemple inventé pour l’illustration. La « température » règle le hasard du tirage.</aside>
+</section>

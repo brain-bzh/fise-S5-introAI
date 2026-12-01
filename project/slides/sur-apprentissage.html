@@ -1,0 +1,13 @@
+<section id="sur-apprentissage" class="slide">
+<div class="head"><p class="eyebrow">02 · DONNÉES, MODALITÉS, TÂCHES</p><h2>Sous-apprentissage et sur-apprentissage</h2></div>
+<div class="panel" style="padding:10px 20px;align-self:center;"><img src="/_blob/03ac138de0ef43187cb3798a78a9f16c" alt="Trois ajustements polynomiaux de 15 points bruités : une droite trop simple, un polynôme de degré 3 proche de la vraie courbe, un polynôme de degré 14 qui oscille" style="width:1120px;height:343px;object-fit:contain;"></div>
+<div class="row center" style="gap:40px;">
+<div class="panel" style="padding:8px;"><img src="/_blob/fa7521e66b622bac5dbb8c8059a6d0cf" alt="Erreur d’apprentissage et erreur de validation en fonction du degré du polynôme : l’erreur de validation remonte au-delà du degré 3" style="width:420px;height:269px;object-fit:contain;"></div>
+<ul class="bullets grow">
+<li><b>Sous-apprentissage</b> : modèle trop simple, erreur élevée partout</li>
+<li><b>Sur-apprentissage</b> : le modèle apprend « par cœur » le bruit ; erreur faible en apprentissage, forte en validation</li>
+<li><b>Remèdes</b> : plus de données, régularisation, modèle plus simple, arrêt précoce</li>
+</ul>
+</div>
+<aside>Figures générées avec scikit-learn : 15 points bruités autour d’une fonction cosinus, régressions polynomiales de degré 1 à 14, erreur de validation mesurée sur 200 autres points. Le meilleur compromis (degré 3) est celui qui minimise l’erreur de validation, pas l’erreur d’apprentissage.</aside>
+</section>

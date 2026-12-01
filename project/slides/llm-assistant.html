@@ -1,0 +1,20 @@
+<section id="llm-assistant" class="slide">
+<div class="head"><p class="eyebrow">04 · DEEP LEARNING</p><h2>D’un LLM à un assistant conversationnel</h2></div>
+<p class="lead">Le schéma des modèles de fondation : pré-entraînement, puis spécialisation.</p>
+<div class="row" style="gap:20px;align-items:stretch;margin-top:10px;">
+<div class="card grow rise" style="--i:0;gap:14px;"><p class="num">1</p><h3>Pré-entraînement</h3><p class="tag" style="align-self:flex-start;">auto-supervisé</p>
+<p class="txt">Prédire le token suivant sur le web, des livres, du code</p>
+<p class="small" style="color:#5E6B78;">→ un « modèle de base » qui complète du texte</p></div>
+<div style="display:flex;align-items:center;"><x-shape kind="arrow-right" style="width:52px;height:26px;background:#8FA3B5;"></x-shape></div>
+<div class="card grow rise" style="--i:1;gap:14px;"><p class="num">2</p><h3>Ajustement supervisé</h3><p class="tag" style="align-self:flex-start;background:#B85310;">supervisé</p>
+<p class="txt">Des exemples de dialogues (instruction → bonne réponse) écrits par des humains</p>
+<p class="small" style="color:#5E6B78;">→ le modèle suit des instructions</p></div>
+<div style="display:flex;align-items:center;"><x-shape kind="arrow-right" style="width:52px;height:26px;background:#8FA3B5;"></x-shape></div>
+<div class="card grow rise" style="--i:2;gap:14px;"><p class="num">3</p><h3>Alignement (RLHF)</h3><p class="tag" style="align-self:flex-start;background:#13283D;">renforcement</p>
+<p class="txt">Des humains classent plusieurs réponses ; un modèle de récompense guide l’apprentissage</p>
+<p class="small" style="color:#5E6B78;">→ réponses utiles, honnêtes, sans danger</p></div>
+</div>
+<div class="card" style="background:#FFFFFF;border:2px solid #C9D5DD;padding:20px 32px;"><p class="txt">Depuis fin 2024 : renforcement sur des réponses <b>vérifiables</b> (maths, code) → <b>modèles de raisonnement</b>.</p></div>
+<p class="src">Ouyang et al., « Training language models to follow instructions with human feedback » (InstructGPT), 2022</p>
+<aside>Les trois familles du cours se retrouvent dans un seul assistant : auto-supervisé (étape 1), supervisé (étape 2), renforcement (étape 3). RLHF = Reinforcement Learning from Human Feedback. ChatGPT (novembre 2022) a popularisé cette recette.</aside>
+</section>

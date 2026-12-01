@@ -1,0 +1,33 @@
+<section id="raisonnement-agents" class="slide">
+<div class="head"><p class="eyebrow">05 · PERSPECTIVES</p><h2>Modèles de raisonnement et agents</h2></div>
+<div class="row" style="gap:32px;">
+<div class="card" style="width:720px;gap:16px;">
+<h3>Modèles de raisonnement</h3>
+<ul class="bullets">
+<li>Le modèle « réfléchit » avant de répondre : il produit une longue chaîne de raisonnement</li>
+<li>Entraînés par renforcement sur des problèmes vérifiables (maths, code)</li>
+<li>Ex. : OpenAI o1 (2024), DeepSeek-R1 (2025)</li>
+<li>Plus de calcul à l’inférence : ×10 et plus d’énergie par requête</li>
+</ul>
+</div>
+<div class="card grow" style="gap:16px;">
+<h3>Agents</h3>
+<p class="txt">Un LLM qui utilise des <b>outils</b>, en boucle, pour accomplir une tâche :</p>
+<div class="row center" style="gap:10px;">
+<div class="panel" style="width:200px;height:110px;"><p class="small strong">LLM</p><p class="cap">planifie</p></div>
+<x-shape kind="arrow-right" style="width:40px;height:22px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:200px;height:110px;"><p class="small strong">Outil</p><p class="cap">web, code, fichiers</p></div>
+<x-shape kind="arrow-right" style="width:40px;height:22px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:200px;height:110px;"><p class="small strong">Observation</p><p class="cap">résultat</p></div>
+</div>
+<div class="row center" style="gap:12px;"><x-shape kind="arrow-left" style="width:640px;height:26px;background:#B85310;"></x-shape></div>
+<p class="cap" style="text-align:center;">on recommence jusqu’à ce que la tâche soit accomplie</p>
+<ul class="bullets sm">
+<li>Ex. : agents de programmation, navigation web, recherche documentaire</li>
+<li>Durée des tâches réalisables : ×2 environ tous les 7 mois (METR, 2025)</li>
+<li>Enjeux : fiabilité, sécurité (injection de prompt), coût</li>
+</ul>
+</div>
+</div>
+<aside>Modèles de raisonnement : OpenAI o1 (septembre 2024), DeepSeek-R1 (janvier 2025, poids ouverts). Le surcoût énergétique des requêtes de raisonnement ou agentiques (×10 et plus) vient de Oviedo et al., Joule (2026), cité sur la diapo Impact. METR, « Measuring AI Ability to Complete Long Tasks » (mars 2025) : la durée des tâches que les agents réussissent double environ tous les 7 mois depuis 2019. Injection de prompt : une page web ou un document contient des instructions cachées qui détournent l’agent.</aside>
+</section>

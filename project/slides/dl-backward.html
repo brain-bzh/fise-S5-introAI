@@ -1,0 +1,44 @@
+<section id="dl-backward" class="slide">
+<div class="head"><p class="eyebrow">04 · DEEP LEARNING</p><h2>L’apprentissage profond (<i>Deep Learning</i>)</h2></div>
+<p class="lead">L’apprentissage profond est une forme particulière d’apprentissage automatique : <b>composition de fonctions simples, apprentissage de bout en bout</b>.</p>
+<div class="col" style="gap:14px;margin-top:10px;">
+<div class="row center" style="gap:16px;">
+<div class="fig" style="gap:6px;"><img src="/_blob/07f56110574934a72c3d9ded8b899c88" alt="Photo en entrée du réseau" style="width:180px;height:120px;object-fit:cover;border-radius:10px;"><p class="cap">données brutes</p></div>
+<x-shape kind="arrow-right" style="width:48px;height:24px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;background:#E8EFF2;border-color:#00789F;"></div>
+<x-shape kind="line" style="width:28px;height:3px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;"></div>
+<x-shape kind="line" style="width:28px;height:3px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;"></div>
+<x-shape kind="line" style="width:28px;height:3px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;"></div>
+<p class="lead" style="color:#5E6B78;">…</p>
+<div class="panel" style="width:110px;height:110px;"></div>
+<x-shape kind="arrow-right" style="width:48px;height:24px;background:#8FA3B5;"></x-shape>
+<div class="col" style="gap:0;flex:none;white-space:nowrap;"><p class="small">catégorie 1</p><p class="small">catégorie 2</p><p class="small">…</p><p class="small">catégorie N</p></div>
+<x-shape kind="arrow-right" style="width:48px;height:24px;background:#8FA3B5;"></x-shape>
+<div class="card" style="background:#FFFFFF;border:3px solid #B85310;padding:16px 22px;gap:2px;align-items:center;"><p class="txt strong" style="color:#B85310;">erreur L</p><p class="cap">vs étiquette</p></div>
+</div>
+<div class="row center" style="gap:0;padding-left:260px;padding-right:40px;"><x-shape kind="arrow-left" style="width:64px;height:34px;background:#B85310;"></x-shape><div style="flex:1;height:14px;background:#B85310;border-radius:0 7px 7px 0;"></div><p class="txt strong" style="color:#B85310;margin-left:16px;white-space:nowrap;">2 · passe arrière</p></div>
+</div>
+<div class="row" style="gap:40px;align-items:stretch;">
+<div class="card grow" style="gap:14px;">
+<p class="txt">Apprentissage par <b>rétropropagation du gradient</b> de l’erreur : on remonte les couches pour savoir comment chaque poids influence l’erreur.</p>
+<p class="txt">Puis <b>descente de gradient stochastique</b> : chaque poids est ajusté dans le sens qui diminue l’erreur.</p>
+</div>
+<div class="card" style="width:620px;background:#FFFFFF;border:2px solid #C9D5DD;gap:14px;align-items:center;">
+<p class="small strong" style="align-self:flex-start;">Règle de dérivation en chaîne</p>
+<div class="row center" style="gap:18px;">
+<div class="col" style="gap:4px;align-items:center;"><p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center; border-bottom:3px solid #13283D;padding:0 6px;">∂L</p><p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center;">∂w</p></div>
+<p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center;">=</p>
+<div class="col" style="gap:4px;align-items:center;"><p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center; border-bottom:3px solid #13283D;padding:0 6px;">∂L</p><p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center;">∂y</p></div>
+<p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center;">×</p>
+<div class="col" style="gap:4px;align-items:center;"><p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center; border-bottom:3px solid #13283D;padding:0 6px;">∂y</p><p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;color:#13283D;text-align:center;">∂w</p></div>
+</div>
+<p class="cap">w : un poids · y : la sortie de sa couche · L : l’erreur</p>
+</div>
+</div>
+<aside>Passe arrière (backward pass). On compare la prédiction à l’étiquette pour obtenir l’erreur L, puis on calcule le gradient de L par rapport à chaque poids en remontant les couches avec la règle de dérivation en chaîne : l’effet d’un poids w sur l’erreur passe par la sortie y de sa couche. Pour une couche plus profonde, la chaîne s’allonge (un facteur par couche traversée).
+- Apprentissage simultané de tous les paramètres par des variantes de la descente de gradient (lien avec la SGD vue en maths)
+- De nombreuses « astuces » empiriques : biais inductifs, normalisations, …</aside>
+</section>

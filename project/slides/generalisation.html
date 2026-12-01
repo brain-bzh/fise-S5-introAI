@@ -1,0 +1,22 @@
+<section id="generalisation" class="slide">
+<div class="head"><p class="eyebrow">02 · DONNÉES, MODALITÉS, TÂCHES</p><h2>Généralisation : apprentissage, validation, test</h2></div>
+<p class="lead">Objectif : bien prédire sur des données <b>jamais vues</b> pendant l’apprentissage.</p>
+<div class="col" style="gap:14px;">
+<div class="row" style="gap:0;border-radius:14px;overflow:hidden;">
+<div style="flex:70;background:#00789F;padding:22px 28px;"><p class="txt" style="color:#F7F7F4;font-weight:700;">Apprentissage · ~70 %</p></div>
+<div style="flex:15;background:#B85310;padding:22px 20px;"><p class="txt" style="color:#F7F7F4;font-weight:700;">Validation</p></div>
+<div style="flex:15;background:#13283D;padding:22px 20px;"><p class="txt" style="color:#F7F7F4;font-weight:700;">Test</p></div>
+</div>
+<p class="cap">Le jeu de données est découpé <b>avant</b> l’apprentissage (proportions indicatives).</p>
+</div>
+<div class="row" style="gap:24px;">
+<div class="card grow"><h3 style="color:#00789F;">Apprentissage</h3><p class="txt">ajuster les paramètres du modèle</p></div>
+<div class="card grow"><h3 style="color:#B85310;">Validation</h3><p class="txt">choisir le modèle et ses réglages (hyperparamètres)</p></div>
+<div class="card grow"><h3>Test</h3><p class="txt">mesurer la performance finale, une seule fois, à la fin</p></div>
+</div>
+<div class="card" style="background:#FFFFFF;border:2px solid #C9D5DD;padding:22px 34px;gap:6px;">
+<p class="txt"><b>Mesurer la performance</b> : taux de bonnes réponses (classification), erreur quadratique moyenne (régression).</p>
+<p class="txt"><b>Règle d’or</b> : ne jamais évaluer un modèle sur ses données d’apprentissage.</p>
+</div>
+<aside>Mentionner la validation croisée (k-fold) quand il y a peu de données. Le jeu de test ne doit servir qu’une fois : sinon on finit par « régler » le modèle sur le test, et la performance annoncée est trop optimiste.</aside>
+</section>

@@ -1,0 +1,33 @@
+<section id="dl-def" class="slide" data-transition="fade">
+<div class="head"><p class="eyebrow">04 · DEEP LEARNING</p><h2>L’apprentissage profond (<i>Deep Learning</i>)</h2></div>
+<p class="lead">L’apprentissage profond est une forme particulière d’apprentissage automatique : <b>composition de fonctions simples, apprentissage de bout en bout</b>.</p>
+<div class="col" style="gap:14px;margin-top:10px;">
+<div class="row center" style="gap:16px;">
+<div class="fig" style="gap:6px;"><img src="/_blob/07f56110574934a72c3d9ded8b899c88" alt="Photo en entrée du réseau" style="width:180px;height:120px;object-fit:cover;border-radius:10px;"><p class="cap">données brutes</p></div>
+<x-shape kind="arrow-right" style="width:48px;height:24px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;background:#E8EFF2;border-color:#00789F;"></div>
+<x-shape kind="line" style="width:28px;height:3px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;"></div>
+<x-shape kind="line" style="width:28px;height:3px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;"></div>
+<x-shape kind="line" style="width:28px;height:3px;background:#8FA3B5;"></x-shape>
+<div class="panel" style="width:110px;height:110px;"></div>
+<p class="lead" style="color:#5E6B78;">…</p>
+<div class="panel" style="width:110px;height:110px;"></div>
+<x-shape kind="arrow-right" style="width:48px;height:24px;background:#8FA3B5;"></x-shape>
+<div class="col" style="gap:0;flex:none;white-space:nowrap;"><p class="small">catégorie 1</p><p class="small">catégorie 2</p><p class="small">…</p><p class="small">catégorie N</p></div>
+</div>
+<div class="row center" style="gap:0;padding-left:260px;padding-right:220px;"><div style="flex:1;height:14px;background:#00789F;border-radius:7px 0 0 7px;"></div><x-shape kind="arrow-right" style="width:64px;height:34px;background:#00789F;"></x-shape><p class="txt strong" style="color:#00789F;margin-left:16px;white-space:nowrap;">1 · passe avant</p></div>
+</div>
+<div class="row" style="gap:40px;align-items:center;">
+<div class="fig" style="align-items:flex-start;"><div class="panel" style="padding:12px;border-color:#00789F;"><img src="/_blob/2145cb2eda852dd1d6bec62bec2dcda9" alt="Neurone formel : chaque boîte du réseau est composée de tels neurones" style="width:480px;height:228px;object-fit:contain;"></div><p class="small">chaque couche : des neurones formels ; poids = paramètres <b>apprenables</b></p></div>
+<div class="card grow" style="gap:14px;">
+<p class="txt">Les données traversent les couches une à une jusqu’à la <b>prédiction</b>.</p>
+<p class="txt">Chaque couche applique une fonction simple (somme pondérée puis non-linéarité) ; composées, elles forment une fonction très complexe.</p>
+</div>
+</div>
+<aside>Passe avant (forward pass). L’apprentissage profond est une forme particulière d’apprentissage automatique dont les caractéristiques sont les suivantes :
+- Architectures assemblant des fonctions simples (~ dizaines de paramètres) pour former des fonctions très complexes (~ milliards de paramètres)
+- Fonctions simples : somme de produits suivie d’une non-linéarité, maximum, moyenne, etc.
+- Objectif : apprentissage automatique d’extracteurs de caractéristiques directement depuis des grandes quantités de données « brutes ».</aside>
+</section>
